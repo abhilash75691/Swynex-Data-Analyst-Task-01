@@ -1,0 +1,4 @@
+index,test_id,test_case,expected,observed,pass_fail,evidence
+0,T01,Normal input,"525 input rows; remove 25 exact duplicate copies; quarantine 17; accept 483.","483 accepted; 17 quarantined; 25 duplicate copies removed.",PASS,"main.py output and quality-log.csv"
+1,T02,Missing input file,"Missing input path should raise FileNotFoundError.","FileNotFoundError was raised successfully.",PASS,"validate.py terminal output"
+2,T03,Invalid date,"Invalid date should fail strict date parsing and be flagged for quarantine.","Invalid date detected; record flagged for quarantine.",PASS,"validate.py terminal output"

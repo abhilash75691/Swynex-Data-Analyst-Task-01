@@ -1,0 +1,7 @@
+Issue,Count,Action
+Original records,525,Loaded original dataset
+Duplicate records removed,25,Removed exact duplicate rows
+Invalid dates,10,Moved records to quarantine
+Missing unit prices,8,Moved records to quarantine
+Clean records,483,Saved cleaned records
+Quarantined records,17,Saved separately for review
